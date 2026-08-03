@@ -1,0 +1,17 @@
+# Pinned to versions verified working in this project's run (Python 3.13).
+# ponytail: skipped plotly (matplotlib covers every saved chart) and statsmodels
+# (scipy.stats.ttest_rel covers the Phase 9 paired significance test).
+pandas==3.0.3
+numpy==2.4.6
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
+matplotlib>=3.9
+seaborn>=0.13
+xgboost>=2.1
+shap>=0.46
+imbalanced-learn>=0.13
+nbformat>=5.10
+nbconvert>=7.16
+ipykernel>=6.29
+streamlit>=1.38
