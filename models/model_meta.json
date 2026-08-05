@@ -1,0 +1,6 @@
+{
+  "threshold": 0.02,
+  "model": "XGBoost",
+  "clv": 600,
+  "offer_cost": 40
+}

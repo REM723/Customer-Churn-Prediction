@@ -1,0 +1,11 @@
+,tenure,Contract,InternetService,MonthlyCharges,TotalCharges,TechSupport,OnlineSecurity,num_addon_services,p_churn,true,pred,error,hypothesis
+3536,1,Month-to-month,Fiber optic,79.15,79.15,No,No,1,0.916,0,1,FP (false alarm),short tenure triggers false alarm; customer actually stays
+2280,8,Month-to-month,Fiber optic,100.15,908.55,Yes,No,3,0.909,0,1,FP (false alarm),high charges look risky but customer is loyal
+85,9,Month-to-month,Fiber optic,99.3,918.75,No,No,3,0.9,0,1,FP (false alarm),high charges look risky but customer is loyal
+3822,6,Month-to-month,Fiber optic,94.05,518.75,No,No,3,0.892,0,1,FP (false alarm),high charges look risky but customer is loyal
+3346,2,Month-to-month,Fiber optic,84.05,186.05,No,No,1,0.889,0,1,FP (false alarm),high charges look risky but customer is loyal
+4039,7,Month-to-month,Fiber optic,94.1,701.3,No,No,2,0.885,0,1,FP (false alarm),high charges look risky but customer is loyal
+2927,1,Month-to-month,Fiber optic,69.9,69.9,No,No,0,0.881,0,1,FP (false alarm),short tenure triggers false alarm; customer actually stays
+2519,2,Month-to-month,Fiber optic,91.45,171.45,No,No,2,0.875,0,1,FP (false alarm),high charges look risky but customer is loyal
+2493,6,Month-to-month,Fiber optic,90.75,512.25,No,No,2,0.866,0,1,FP (false alarm),high charges look risky but customer is loyal
+5905,1,Month-to-month,Fiber optic,85.0,85.0,No,No,2,0.858,0,1,FP (false alarm),high charges look risky but customer is loyal
